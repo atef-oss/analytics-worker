@@ -1,0 +1,25 @@
+{
+  "service": "analytics-worker",
+  "status": "healthy",
+  "timestamp": "2024-10-27T10:00:00Z",
+  "version": "1.2.3",
+  "uptime_seconds": 3600,
+  "cpu_usage": 0.25,
+  "memory_usage": {
+    "total_mb": 4096,
+    "used_mb": 1024
+  },
+  "disk_space": {
+    "total_gb": 100,
+    "available_gb": 50
+  },
+  "queue_depth": {
+    "analytics_events": 10,
+    "reporting_tasks": 0
+  },
+  "last_event_processed": "2024-10-27T09:59:55Z",
+  "errors": [],
+  "warnings": [
+    "Low disk space alert threshold at 20GB"
+  ]
+}
